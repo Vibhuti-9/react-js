@@ -1,0 +1,5 @@
+import { useNavigate } from 'react-router-dom';
+export default function AddProduct() {
+  const navigate = useNavigate();
+  return <div className="admin-page"><h1>Add product</h1><form className="admin-form" onSubmit={(e) => { e.preventDefault(); navigate('/admin/products'); }}><div className="row g-3"><div className="col-md-8"><label>Name</label><input required /></div><div className="col-md-4"><label>Price</label><input required type="number" /></div><div className="col-md-6"><label>Category</label><select><option>Women</option><option>Men</option></select></div><div className="col-md-6"><label>Stock</label><input type="number" defaultValue="0" /></div><div className="col-12"><label>Description</label><textarea rows="5" /></div></div><button className="btn-primary-custom mt-4">Create product</button></form></div>;
+}

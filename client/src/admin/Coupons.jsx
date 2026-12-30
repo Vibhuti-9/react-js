@@ -1,0 +1,3 @@
+export default function Coupons() {
+  return <div className="admin-page"><div className="admin-heading"><h1>Coupons</h1><button className="btn-primary-custom">Create coupon</button></div><div className="admin-table"><table><thead><tr><th>Code</th><th>Discount</th><th>Expires</th><th>Status</th></tr></thead><tbody><tr><td>WELCOME10</td><td>10%</td><td>31 Dec 2026</td><td>Active</td></tr></tbody></table></div></div>;
+}

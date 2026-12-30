@@ -1,0 +1,5 @@
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-width:320px;font-family:Arial,sans-serif;color:#171717;background:#fff}
+button,input,textarea,select{font:inherit}
+a{transition:color .2s,background .2s}

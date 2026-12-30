@@ -1,0 +1,3 @@
+export default function Contact() {
+  return <main className="container section-block contact-page"><div><p className="eyebrow">Get in touch</p><h1>How can we help?</h1><p>Our customer care team is available Monday–Saturday, 9am–6pm.</p><h3>hello@threadly.com</h3><h3>+91 80000 12345</h3></div><form onSubmit={(e) => e.preventDefault()}><input required placeholder="Name" /><input required type="email" placeholder="Email" /><textarea required placeholder="How can we help?" rows="5" /><button className="btn-primary-custom">Send message</button></form></main>;
+}

@@ -1,0 +1,3 @@
+export default function Customers() {
+  return <div className="admin-page"><h1>Customers</h1><div className="admin-table"><table><thead><tr><th>Name</th><th>Email</th><th>Orders</th><th>Spent</th></tr></thead><tbody><tr><td>Aarav Shah</td><td>aarav@example.com</td><td>4</td><td>₹12,450</td></tr><tr><td>Mira Kapoor</td><td>mira@example.com</td><td>2</td><td>₹8,299</td></tr></tbody></table></div></div>;
+}

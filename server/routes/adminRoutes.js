@@ -1,0 +1,10 @@
+const router = require('express').Router();
+const c = require('../controllers/adminController');
+const { protect } = require('../middleware/authMiddleware');
+const admin = require('../middleware/adminMiddleware');
+router.use(protect, admin);
+router.get('/dashboard', c.dashboard);
+router.get('/users', c.users);
+router.get('/orders', c.orders);
+router.put('/orders/:id', c.updateOrder);
+module.exports = router;

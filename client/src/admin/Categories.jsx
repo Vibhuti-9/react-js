@@ -1,0 +1,3 @@
+export default function Categories() {
+  return <div className="admin-page"><div className="admin-heading"><h1>Categories</h1><button className="btn-primary-custom">Add category</button></div><div className="admin-table"><table><thead><tr><th>Name</th><th>Products</th><th>Status</th></tr></thead><tbody><tr><td>Women</td><td>18</td><td>Active</td></tr><tr><td>Men</td><td>21</td><td>Active</td></tr><tr><td>Accessories</td><td>9</td><td>Active</td></tr></tbody></table></div></div>;
+}
